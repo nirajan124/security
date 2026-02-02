@@ -1,0 +1,26 @@
+{
+  "name": "tour-explor-backend",
+  "version": "0.1.0",
+  "description": "Secure Clean Architecture backend for Tour Explor tour website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "argon2": "^0.30.0",
+    "cookie-parser": "^1.4.6",
+    "csurf": "^1.2.2",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "helmet": "^7.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.8.8",
+    "nanoid": "^5.0.7",
+    "speakeasy": "^2.0.0",
+    "uuid": "^9.0.1",
+    "zod": "^3.22.4"
+  }
+}
